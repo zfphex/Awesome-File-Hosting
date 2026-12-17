@@ -12,3 +12,4 @@ All of the following are:
 | https://pixeldrain.com/  | Download limit of 5 GB per day.                                | Yes | Yes  |
 | https://1fichier.com/    | Goofy website. 300GB file limit. Files removed after 15 days.  | Yes | Yes  |
 | https://wormhole.app/    | Files are deleted after 24 hours.                              | No  | Yes  |
+| https://anyshare.ai/     | No signup. 50 MB limit. Links last 1 hour, or 30 days if kept. | No  | Yes  |
